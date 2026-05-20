@@ -114,7 +114,7 @@ Models were evaluated using:
 
 
 ## Project Structure
-
+```text
 
 titanic-ml-project/
 │
