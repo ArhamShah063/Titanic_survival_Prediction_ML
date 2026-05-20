@@ -112,25 +112,10 @@ Models were evaluated using:
 
 ---
 
-## Project Screenshots
-
-### Survival Distribution
-![Survival Distribution](/Users/apple/Desktop/Titanic-ML-project/screenshots/Screenshot 2026-05-20 at 18.31.53.png)
-
-### Gender vs Survival
-![Gender vs Survival](/Users/apple/Desktop/Titanic-ML-project/screenshots/Screenshot 2026-05-20 at 18.32.19.png)
-
-### Correlation Heatmap
-![Correlation Heatmap](/Users/apple/Desktop/Titanic-ML-project/screenshots/Screenshot 2026-05-20 at 18.32.47.png)
-
-### Model Accuracy Comparison
-![Model Comparison](/Users/apple/Desktop/Titanic-ML-project/screenshots/Screenshot 2026-05-20 at 18.33.17.png)
-
----
 
 ## Project Structure
 
-```text
+
 titanic-ml-project/
 │
 ├── data/
